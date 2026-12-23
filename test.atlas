@@ -24,7 +24,7 @@ TileSets/HexaMirabilis/Tiles/Mountain
   orig: 64, 72
   offset: 0, 0
   index: -1
-  TileSets/HexaMirabilis/Edges/Range-Mountain/Range-Mountain-Mountain-TopLeft
+  TileSets/HexaMirabilis/Edges/Range-Mountain/Range-Mountain-Mountain-TopRight
   rotate: false
   xy: 192, 0
   size: 64, 72
@@ -45,7 +45,7 @@ TileSets/HexaMirabilis/Tiles/Mountain
   orig: 64, 72
   offset: 0, 0
   index: -1
-  TileSets/HexaMirabilis/Edges/Range-Mountain/Range-Mountain-Mountain-TopRight
+  TileSets/HexaMirabilis/Edges/Range-Mountain/Range-Mountain-Mountain-TopLeft
   rotate: false
   xy: 384, 0
   size: 64, 72

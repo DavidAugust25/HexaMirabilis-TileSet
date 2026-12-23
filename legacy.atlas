@@ -1693,34 +1693,6 @@ size: 64, 64
 orig: 64, 64
 offset: 0, 0
 index: -1
-TileSets/HexaMirabilis/Tiles/Mountain
-rotate: false
-xy: 512, 476
-size: 64, 100
-orig: 64, 100
-offset: 0, 0
-index: -1
-TileSets/HexaMirabilis/Tiles/Mountain2
-rotate: false
-xy: 576, 476
-size: 64, 100
-orig: 64, 100
-offset: 0, 0
-index: -1
-TileSets/HexaMirabilis/Tiles/Mountain3
-rotate: false
-xy: 640, 476
-size: 64, 100
-orig: 64, 100
-offset: 0, 0
-index: -1
-TileSets/HexaMirabilis/Tiles/Mountain4
-rotate: false
-xy: 704, 476
-size: 64, 100
-orig: 64, 100
-offset: 0, 0
-index: -1
 TileSets/HexaMirabilis/Tiles/Volcano
 rotate: false
 xy: 768, 476

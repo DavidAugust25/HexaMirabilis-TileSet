@@ -1,0 +1,54 @@
+test.png
+size: 448, 72
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/HexaMirabilis/Tiles/Mountain
+  rotate: false
+  xy: 0, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Tiles/Mountain2
+  rotate: false
+  xy: 64, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Tiles/Mountain
+  rotate: false
+  xy: 128, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Mountain-Range/Mountain-Range-Mountain-TopRight
+  rotate: false
+  xy: 192, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Mountain-Range/Mountain-Range-Mountain-BottomLeft
+  rotate: false
+  xy: 256, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Mountain-Range/Mountain-Range-Mountain-BottomRight
+  rotate: false
+  xy: 320, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Mountain-Range/Mountain-Range-Mountain-TopLeft
+  rotate: false
+  xy: 384, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1

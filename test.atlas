@@ -52,56 +52,56 @@ TileSets/HexaMirabilis/Tiles/Mountain
   orig: 64, 72
   offset: 0, 0
   index: -1
-  TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-Top
+  TileSets/HexaMirabilis/Edges/Base-Plains/Base-Plains-Mountain-Top
   rotate: false
   xy: 448, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0
   index: -1
-  TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Land-Bottom
+  TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Plains-Bottom
   rotate: false
   xy: 512, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0
   index: -1
-TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-TopLeft
+TileSets/HexaMirabilis/Edges/Base-Plains/Base-Plains-Mountain-TopLeft
   rotate: false
   xy: 576, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0
   index: -1
-TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Land-BottomRight
+TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Plains-BottomRight
   rotate: false
   xy: 640, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0
   index: -1
-  TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Land-BottomLeft
+  TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Plains-BottomLeft
   rotate: false
   xy: 704, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0
   index: -1
-TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-TopRight
+TileSets/HexaMirabilis/Edges/Base-Plains/Base-Plains-Mountain-TopRight
   rotate: false
   xy: 768, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0
   index: -1
-  TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-BottomRight
+  TileSets/HexaMirabilis/Edges/Base-Plains/Base-Plains-Mountain-BottomRight
   rotate: false
   xy: 832, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0
   index: -1
-  TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-BottomLeft
+  TileSets/HexaMirabilis/Edges/Base-Plains/Base-Plains-Mountain-BottomLeft
   rotate: false
   xy: 896, 0
   size: 64, 72

@@ -1,5 +1,5 @@
 test.png
-size: 448, 72
+size: 960, 72
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
@@ -48,6 +48,62 @@ TileSets/HexaMirabilis/Tiles/Mountain
   TileSets/HexaMirabilis/Edges/Range-Mountain/Range-Mountain-Mountain-TopLeft
   rotate: false
   xy: 384, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-Top
+  rotate: false
+  xy: 448, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Land-Bottom
+  rotate: false
+  xy: 512, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-TopLeft
+  rotate: false
+  xy: 576, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Land-BottomRight
+  rotate: false
+  xy: 640, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Base-Mountain/Base-Mountain-Land-BottomLeft
+  rotate: false
+  xy: 704, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-TopRight
+  rotate: false
+  xy: 768, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-BottomRight
+  rotate: false
+  xy: 832, 0
+  size: 64, 72
+  orig: 64, 72
+  offset: 0, 0
+  index: -1
+  TileSets/HexaMirabilis/Edges/Base-Land/Base-Land-Mountain-BottomLeft
+  rotate: false
+  xy: 896, 0
   size: 64, 72
   orig: 64, 72
   offset: 0, 0

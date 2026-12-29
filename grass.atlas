@@ -12,7 +12,7 @@ offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland2
 rotate: false
-xy: 64, 128
+xy: 64, 0
 size: 64, 60
 orig: 64, 60
 offset: 0, 0

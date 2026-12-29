@@ -1,4 +1,4 @@
-grassland.png
+grass.png
 size: 640, 60
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear

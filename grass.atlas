@@ -6,70 +6,70 @@ repeat: none
 TileSets/HexaMirabilis/Tiles/Grassland
 rotate: false
 xy: 0, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland2
 rotate: false
 xy: 64, 128
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland3
 rotate: false
 xy: 128, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland4
 rotate: false
 xy: 192, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland5
 rotate: false
 xy: 256, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland6
 rotate: false
 xy: 320, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland7
 rotate: false
 xy: 384, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland8
 rotate: false
 xy: 448, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland9
 rotate: false
 xy: 512, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
 TileSets/HexaMirabilis/Tiles/Grassland10
 rotate: false
 xy: 576, 0
-size: 64, 64
-orig: 64, 64
+size: 64, 60
+orig: 64, 60
 offset: 0, 0
 index: -1
